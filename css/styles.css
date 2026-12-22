@@ -1,5 +1,5 @@
 /* Colors: change --blood (header), --red (accent) and --paper (background). */
-:root{--blood:#5c0711;--red:#a40e22;--paper:#fff7f6;--card:#fff;--ink:#ffffff;--mute:#80525a;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{--blood:#5c0711;--red:#a40e22;--paper:#fff7f6;--card:#fff;--ink:#2b0509cc;--mute:#80525a;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){--paper:#1d0307;--card:#31080e;--ink:#fff1f1;--mute:#d3a3a9;color-scheme:dark}}
 :root[data-theme=dark]{--paper:#1d0307;--card:#31080e;--ink:#fff1f1;--mute:#d3a3a9;color-scheme:dark}
 *{box-sizing:border-box;margin:0}html{scroll-padding-top:env(safe-area-inset-top,0px)}
@@ -24,13 +24,13 @@ input:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 .x path{stroke:var(--red);stroke-width:3;fill:none;vector-effect:non-scaling-stroke;stroke-dasharray:1;stroke-dashoffset:1;opacity:0}
 .done .x path{stroke-dashoffset:0;opacity:.75;transition:stroke-dashoffset .5s}
 .done .d{background:var(--blood)}.done h2,.done p{opacity:.55}
-.lone{margin:26px 0 16px;min-height:190px;background:url("../assets/banner.jpg") center 62%/cover;display:flex;align-items:flex-start;padding:18px;color:#2b0509}
+.lone{margin:26px 0 16px;min-height:190px;background:url("../assets/banner.jpg") center 62%/cover;display:flex;align-items:flex-start;padding:18px;color:#ffffff}
 .lone span{font:700 1.6rem Oswald,sans-serif}
 .plan{display:flex;gap:18px;align-items:center}.plan img{width:130px}
 canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9}
 #toast{position:fixed;left:50%;bottom:0;transform:translate(-50%,150%);background:var(--blood);color:#fff;padding:14px 22px;margin-bottom:calc(18px + env(safe-area-inset-bottom,0px));font:500 1.2rem Oswald,sans-serif;border:2px solid #fff;transition:.4s;z-index:10;width:max-content;max-width:92%;visibility:hidden}
 #toast.on{transform:translate(-50%,0);visibility:visible}
 dialog{margin:auto;border:4px solid var(--red);padding:0;width:min(92vw,620px);background:var(--card);color:var(--ink);text-align:center}
-dialog::backdrop{background:#ffffffcc}dialog img{width:100%;display:block}dialog p{padding:12px}
+dialog::backdrop{background:#2b0509cc}dialog img{width:100%;display:block}dialog p{padding:12px}
 button{font:600 1rem "Source Sans 3",sans-serif;background:var(--red);color:#fff;border:0;padding:9px 20px;margin-bottom:14px;cursor:pointer}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
