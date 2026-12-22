@@ -31,6 +31,6 @@ canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index
 #toast{position:fixed;left:50%;bottom:0;transform:translate(-50%,150%);background:var(--blood);color:#fff;padding:14px 22px;margin-bottom:calc(18px + env(safe-area-inset-bottom,0px));font:500 1.2rem Oswald,sans-serif;border:2px solid #fff;transition:.4s;z-index:10;width:max-content;max-width:92%;visibility:hidden}
 #toast.on{transform:translate(-50%,0);visibility:visible}
 dialog{margin:auto;border:4px solid var(--red);padding:0;width:min(92vw,620px);background:var(--card);color:var(--ink);text-align:center}
-dialog::backdrop{background:#2b0509cc}dialog img{width:100%;display:block}dialog p{padding:12px}
+dialog::backdrop{background:#ffffffcc}dialog img{width:100%;display:block}dialog p{padding:12px}
 button{font:600 1rem "Source Sans 3",sans-serif;background:var(--red);color:#fff;border:0;padding:9px 20px;margin-bottom:14px;cursor:pointer}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
