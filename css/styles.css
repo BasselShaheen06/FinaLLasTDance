@@ -1,5 +1,5 @@
 /* Colors: change --blood (header), --red (accent) and --paper (background). */
-:root{--blood:#5c0711;--red:#a40e22;--paper:#fff7f6;--card:#fff;--ink:#2b0509;--mute:#80525a;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{--blood:#5c0711;--red:#a40e22;--paper:#fff7f6;--card:#fff;--ink:#ffffff;--mute:#80525a;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){--paper:#1d0307;--card:#31080e;--ink:#fff1f1;--mute:#d3a3a9;color-scheme:dark}}
 :root[data-theme=dark]{--paper:#1d0307;--card:#31080e;--ink:#fff1f1;--mute:#d3a3a9;color-scheme:dark}
 *{box-sizing:border-box;margin:0}html{scroll-padding-top:env(safe-area-inset-top,0px)}
